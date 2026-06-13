@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","lib":["ES2022","DOM"],"strict":true,"skipLibCheck":true,"module":"ESNext","moduleResolution":"Bundler","noEmit":true,"jsx":"react-jsx"},"include":["packages/shared/src/**/*.ts","supabase/functions/**/*.ts","apps/mobile-driver/src/**/*.ts","apps/mobile-customer/src/**/*.ts","apps/restaurant-tablet/src/**/*.ts","apps/admin/src/**/*.tsx"]}
